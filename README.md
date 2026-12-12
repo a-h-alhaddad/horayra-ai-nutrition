@@ -129,3 +129,15 @@ docs                    data notes and integration guide
 There is no login: anyone who can open the app can see and change every profile. It listens only on this computer for that reason. [docs/INTEGRATION.md](docs/INTEGRATION.md) lists what to add first and how to connect it to horayra.life.
 
 The logo, photos and texts belong to Horayra and were downloaded from horayra.life. The font is Alexandria (open licence), because the website's own font is commercial.
+
+## Screenshots
+
+![Home Page](Home.jpeg)
+
+![My Cats](MyCats.jpeg)
+
+![Tell us about your cat](tellus.jpeg)
+
+![Nutrition Plan](Plan.jpeg)
+
+![Ask Horayra](Ask.jpeg)
