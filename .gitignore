@@ -1,0 +1,25 @@
+﻿.env
+.env.*
+!.env.example
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+.next/
+dist/
+build/
+.git/
+
+.cache/
+.claude/
+
+# Local databases and generated vector storage
+backend/storage/
+!backend/storage/.gitkeep
+
+# Temporary build files
+*.tsbuildinfo
+
+# Local email outbox
+*.eml

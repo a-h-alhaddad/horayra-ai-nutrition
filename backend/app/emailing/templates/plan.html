@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="{{ locale }}" dir="{{ dir }}">
+<body style="margin:0;background:#f5f3fb;font-family:Alexandria,Tahoma,Arial,sans-serif;color:#4a4a4a">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" dir="{{ dir }}" style="max-width:560px;width:100%;background:#ffffff;border:1px solid #e3e0ee;border-radius:18px">
+<tr><td style="background:#4f4089;border-radius:18px 18px 0 0;padding:24px 28px;color:#ffffff;font-size:22px;font-weight:600">{{ t.title }}: {{ pet.name }}</td></tr>
+<tr><td style="padding:24px 28px;line-height:1.8">
+<p style="margin:0 0 4px;color:#4f4089;font-weight:600">{{ product.name[locale] }}</p>
+<p style="margin:0;font-size:34px;font-weight:600;color:#4f4089">{{ calculation.daily_grams }} {{ t.unit }}</p>
+<p style="margin:0 0 16px">{{ t.kcal }}: {{ calculation.daily_kcal }} {{ t.kcal_unit }}<br>
+{{ t.range }}: {{ calculation.daily_grams_min }}-{{ calculation.daily_grams_max }} {{ t.unit }}<br>
+{{ t.meals }}: {{ calculation.grams_per_meal | join(" + ") }} {{ t.unit }}</p>
+<p style="margin:0 0 4px;color:#4f4089;font-weight:600">{{ t.switch }}</p>
+<p style="margin:0 0 16px">{% for step in transition.steps %}{{ t.days }} {{ step.days }}: {{ step.new_percent }}%<br>{% endfor %}</p>
+<p style="margin:0;font-size:13px;color:#5a5a5a">{{ t.calc }}{% if energy_note %}<br>{{ t.energy }}: {{ energy_note }}{% endif %}<br>{{ t.vet }}</p>
+</td></tr></table>
+</td></tr></table>
+</body>
+</html>

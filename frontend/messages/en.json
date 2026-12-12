@@ -1,0 +1,89 @@
+{
+  "meta": { "title": "Horayra AI Nutrition", "description": "Tell us about your cat and get a daily feeding plan with Horayra." },
+  "nav": { "home": "Home", "pets": "My Cats", "products": "Products", "assistant": "Ask Horayra", "cta": "Tell Us About Your Cat", "menu": "Menu", "switch": "العربية", "skip": "Skip to content" },
+  "home": {
+    "eyebrow": "Get to know your pet",
+    "title": "We'd love to get to know your cat",
+    "subtitle": "Let's work out the daily meals that suit them",
+    "body": "Answer a few quick questions. You'll get a daily amount, a suitable Horayra food, and a step-by-step way to switch.",
+    "ask": "Ask about our food",
+    "banner": "Horayra cat food. Saudi made, global standards.",
+    "ranges": "Discover our products",
+    "all": "See all products"
+  },
+  "pets": { "title": "My cats", "empty": "No cats here yet. Add your first one to get a feeding plan.", "add": "Add a cat", "view": "View plan" },
+  "form": {
+    "title": "We'd love to get to know your cat", "subtitle": "So we can work out their daily meals", "editTitle": "Edit {name}'s details",
+    "name": "What's their name?", "namePlaceholder": "Your cat's name",
+    "sex": "Sex", "male": "Male", "female": "Female",
+    "age": "How old are they?", "years": "Years", "months": "Months",
+    "weight": "How much do they weigh? (kg)", "weightHint": "We need the weight to calculate calories.",
+    "activity": "Activity level", "low": "Low", "medium": "Medium", "high": "High",
+    "breed": "What breed? (optional)", "breedPlaceholder": "For example: Persian",
+    "neutered": "Sterilized?", "nursing": "Nursing kittens now?", "yes": "Yes", "no": "No",
+    "email": "Email (optional)", "emailHint": "Stored on this device only, to fill in the send form.",
+    "submit": "Calculate daily meals", "save": "Save changes", "saving": "Saving…",
+    "delete": "Delete this cat", "deleteConfirm": "Delete {name} and all saved plans? This can't be undone."
+  },
+  "plan": {
+    "title": "{name}'s daily meals", "edit": "Edit details", "food": "Choose the food", "perDay": "grams a day",
+    "kcal": "{kcal} kcal a day", "range": "Expected range: {min} to {max} g",
+    "meals": "Split across the day", "meal": "Meal {n}", "grams": "{g} g",
+    "switch": "Switching to the new food", "days": "Days {days}", "newFood": "{p}% Horayra", "switchSource": "From Horayra's official guide",
+    "how": "How we calculated this",
+    "formula": "Resting energy is 70 × {weight} kg ^ 0.75 = {rer} kcal. We multiply by {factor} for life stage, then by {activity} for activity. Grams are the calories divided by the food's {energy} kcal/kg.",
+    "energyNote": "Food calories used here",
+    "notOfficial": "This is calculated by the app. It is not an official Horayra feeding table.",
+    "assumption": "Prototype assumption",
+    "explain": "Explain this plan simply", "explaining": "Writing the explanation. This can take a minute…",
+    "byAi": "This remark was written by AI from the product description.",
+    "vet": "This plan is guidance only and does not replace your veterinarian.",
+    "unavailable": {
+      "nursing": "We don't show a gram amount for nursing mothers, because their needs change quickly and we have no verified formula for them. Please ask your vet. Horayra Mother & Kitten is made for this stage.",
+      "too_young": "Horayra Kitten food starts from 2 months of age, so there is no plan yet. Please ask your vet about feeding kittens this young."
+    }
+  },
+  "recommend": {
+    "title": "Not sure which food suits them?", "body": "The assistant checks the profile, searches suitable products and picks one.",
+    "placeholder": "Anything you care about? For example: a shiny coat", "run": "Recommend a food",
+    "working": "Working on it. This can take a minute or two…",
+    "steps": { "get_pet_profile": "Read the cat's profile", "search_products": "Searched suitable products", "get_product": "Checked product details", "calculate_feeding_plan": "Calculated the amount", "recommend_product": "Picked a food" },
+    "byAgent": "Picked by the AI assistant from suitable products", "byRules": "Picked by our matching rules",
+    "use": "Use this food in the plan", "askVet": "This is a Care Line product. Check with your vet before using it for a health concern.",
+    "none": "No suitable product for this age yet."
+  },
+  "email": {
+    "title": "Email this plan", "to": "Email address", "send": "Send the plan", "sending": "Sending…",
+    "outboxHint": "Demo mode: the email is saved as a file on this computer and not sent.",
+    "savedOutbox": "Saved to the local outbox as {file}. Nothing was sent.", "sent": "Plan sent to {to}."
+  },
+  "products": {
+    "eyebrow": "Horayra Products", "title": "Nutrition designed around your cat",
+    "search": "Describe what your cat needs", "searchPlaceholder": "For example: food for a sterilized cat that gains weight",
+    "searchButton": "Search", "clear": "Show all", "searching": "Searching…",
+    "results": "Closest matches", "noResults": "Nothing matched. Try describing it another way.", "keyword": "AI search is off, so this is a simple word search.",
+    "main": "Horayra range", "care": "Care Line", "careNote": "Check with your vet before choosing a Care Line food for a health concern.",
+    "details": "See details", "benefits": "Key benefits", "sizes": "Available sizes", "key": "Highlighted ingredients", "ingredients": "Ingredients",
+    "analysis": "Nutrition analysis", "protein": "Protein", "fat": "Fat", "fiber": "Fiber", "ash": "Ash", "energy": "Energy",
+    "source": "Source", "official": "Official page on horayra.life", "dataNotes": "Data notes", "noIngredients": "No full ingredient list is published."
+  },
+  "status": { "official": "Official", "unconfirmed": "Needs confirmation", "demo": "Demo value", "unavailable": "Not available" },
+  "assistant": {
+    "title": "Ask Horayra", "body": "Answers come only from Horayra's published information, with the sources shown.",
+    "placeholder": "Ask about products, ingredients or feeding", "send": "Ask", "thinking": "Reading the sources. This can take a minute…",
+    "try": "Try asking", "examples": ["How do I switch my cat to Horayra?", "Does the food contain soy?", "How much protein is in the kitten food?"],
+    "sources": "Sources", "you": "You", "bot": "Horayra", "offline": "The AI assistant is off right now. Feeding plans and products still work.",
+    "saved": "Saved answer from an earlier question.",
+    "disclaimer": "The assistant can make mistakes and does not give veterinary advice."
+  },
+  "errors": {
+    "offline": "We can't reach the server. Check that the backend is running.", "unknown": "Something went wrong. Please try again.",
+    "invalid": "Some details don't look right. Please check the form.", "ollama_offline": "The AI is off. Start Ollama and try again.",
+    "model_missing": "An AI model is not installed. See the README for setup.", "index_missing": "The knowledge index is not built yet. See the README for setup.",
+    "ai_failed": "The AI stopped before finishing. Please try again.", "smtp_failed": "The email could not be sent. Check the SMTP settings.",
+    "smtp_not_configured": "Email sending is on, but no SMTP server is set.", "product_not_suitable": "That food doesn't suit this cat.",
+    "pet_not_found": "This cat no longer exists.", "notFound": "We couldn't find that page.", "retry": "Try again", "home": "Back to home"
+  },
+  "footer": { "note": "Prototype. Runs locally with free, open tools.", "site": "horayra.life", "company": "Delicious Food Factory", "rights": "Horayra, Saudi Arabia" },
+  "age": { "years": "{n} y", "months": "{n} mo" }
+}

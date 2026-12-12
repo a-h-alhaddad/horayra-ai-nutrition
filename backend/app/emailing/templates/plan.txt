@@ -1,0 +1,15 @@
+{{ t.title }}: {{ pet.name }}
+
+{{ t.food }}: {{ product.name[locale] }}
+{{ t.kcal }}: {{ calculation.daily_kcal }} {{ t.kcal_unit }}
+{{ t.grams }}: {{ calculation.daily_grams }} {{ t.unit }}
+{{ t.range }}: {{ calculation.daily_grams_min }}-{{ calculation.daily_grams_max }} {{ t.unit }}
+{{ t.meals }}: {{ calculation.grams_per_meal | join(" + ") }} {{ t.unit }}
+
+{{ t.switch }}:
+{% for step in transition.steps %}- {{ t.days }} {{ step.days }}: {{ step.new_percent }}%
+{% endfor %}
+{{ t.calc }}
+{% if energy_note %}{{ t.energy }}: {{ energy_note }}
+{% endif %}{{ t.vet }}
+{{ product.source_url[locale] }}

@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "adult",
+    "line": "main",
+    "name": {
+      "ar": "هريرة للقطط البالغة",
+      "en": "Horayra Adult"
+    },
+    "flavor": {
+      "ar": "دجاج وخضار",
+      "en": "Chicken & Vegetables"
+    },
+    "tagline": {
+      "ar": "تغذية متوازنة لقطتك البالغة",
+      "en": "Balanced nutrition for your adult cat"
+    },
+    "description": {
+      "ar": "غذاء جاف متكامل ومتوازن لاحتياجات القطط البالغة اليومية من عمر سنة فأكثر، ببروتين الدجاج مع الخضار والفيتامينات والمعادن.",
+      "en": "Complete, balanced dry food for the everyday needs of adult cats from one year old, with chicken protein, vegetables, vitamins and minerals."
+    },
+    "benefits": {
+      "ar": [
+        "بروتين يدعم الكتلة العضلية",
+        "تغذية يومية متوازنة",
+        "فيتامينات ومعادن أساسية",
+        "الشمندر والكركم مصادر طبيعية لمضادات الأكسدة"
+      ],
+      "en": [
+        "Protein to support lean muscle",
+        "Balanced everyday nutrition",
+        "Essential vitamins and minerals",
+        "Beetroot and turmeric as natural antioxidant sources"
+      ]
+    },
+    "key_ingredients": [
+      {
+        "ar": "شمندر",
+        "en": "Beetroot"
+      },
+      {
+        "ar": "كركم",
+        "en": "Turmeric"
+      },
+      {
+        "ar": "إم أو إس وإف أو إس",
+        "en": "MOS & FOS"
+      }
+    ],
+    "ingredients": {
+      "text": {
+        "ar": "دجاج، ذرة، نخالة قمح، دهن الدجاج، زيت السمك، أحشاء دجاج، بطاطس، قرع، كوسة، جزر، قشر بذور السيليوم، خل (مواد حافظة طبيعية)، ريحان",
+        "en": "Chicken, corn, wheat bran, chicken digest, fish oil, chicken guts, potatoes, pumpkin, zucchini, carrots, psyllium seed husk, vinegar (natural preservatives), basil"
+      },
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-adult-all-ingredients.webp",
+      "note": {
+        "ar": "قائمة لوحة المكونات في الموقع تختلف عن القائمة المطبوعة على ظهر الكيس.",
+        "en": "The website ingredient panel differs from the list printed on the bag back."
+      }
+    },
+    "sizes": [
+      "420 g",
+      "1.5 kg",
+      "4 kg",
+      "7 kg",
+      "14 kg"
+    ],
+    "analysis": {
+      "protein": {
+        "value": 28,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=3",
+        "note": null
+      },
+      "fat": {
+        "value": 11,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=3",
+        "note": null
+      },
+      "fiber": {
+        "value": 4,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=3",
+        "note": null
+      },
+      "ash": {
+        "value": 6,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=3",
+        "note": null
+      }
+    },
+    "energy": {
+      "value": 3985,
+      "unit": "kcal/kg",
+      "status": "official",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-adult-4kg-back.webp",
+      "note": null
+    },
+    "eligibility": {
+      "life_stages": [
+        "adult"
+      ],
+      "neutered_only": false,
+      "nursing_only": false
+    },
+    "needs": [
+      "everyday",
+      "energy"
+    ],
+    "color": "#974F80",
+    "image": "/brand/products/adult.webp",
+    "source_url": {
+      "ar": "https://horayra.life/منتجات-هريرة/",
+      "en": "https://horayra.life/en/products/"
+    },
+    "data_notes": []
+  },
+  {
+    "id": "kitten",
+    "line": "main",
+    "name": {
+      "ar": "هريرة للقطط الصغيرة",
+      "en": "Horayra Kitten"
+    },
+    "flavor": {
+      "ar": "دجاج وخضار",
+      "en": "Chicken & Vegetables"
+    },
+    "tagline": {
+      "ar": "بداية غذائية تواكب نمو قطتك",
+      "en": "The right start for a growing kitten"
+    },
+    "description": {
+      "ar": "غذاء جاف متكامل للقطط الصغيرة من عمر شهرين إلى 12 شهرًا، يدعم النمو والتطور في المراحل الأولى.",
+      "en": "Complete dry food for kittens from 2 to 12 months old, supporting growth and development in their first stages of life."
+    },
+    "benefits": {
+      "ar": [
+        "بروتين يدعم النمو والعضلات",
+        "معادن لنمو العظام والأسنان",
+        "سهل الهضم للقطط الصغيرة",
+        "فيتامينات وخضروات لدعم المناعة"
+      ],
+      "en": [
+        "Protein to support growth and muscle",
+        "Minerals for bones and teeth",
+        "Easy to digest for kittens",
+        "Vitamins and vegetables to support immunity"
+      ]
+    },
+    "key_ingredients": [
+      {
+        "ar": "شمندر",
+        "en": "Beetroot"
+      },
+      {
+        "ar": "كركم",
+        "en": "Turmeric"
+      },
+      {
+        "ar": "إم أو إس وإف أو إس",
+        "en": "MOS & FOS"
+      }
+    ],
+    "ingredients": {
+      "text": {
+        "ar": "دجاج، ذرة، نخالة قمح، دهن الدجاج، زيت السمك، أحشاء دجاج، بطاطس، قرع، كوسة، جزر، قشر بذور السيليوم، خل (مواد حافظة طبيعية)، ريحان",
+        "en": "Chicken, corn, wheat bran, chicken digest, fish oil, chicken guts, potatoes, pumpkin, zucchini, carrots, psyllium seed husk, vinegar (natural preservatives) salt, basil"
+      },
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-kitten-all-ingredients.webp",
+      "note": {
+        "ar": "قائمة لوحة المكونات في الموقع تختلف عن القائمة المطبوعة على ظهر الكيس.",
+        "en": "The website ingredient panel differs from the list printed on the bag back."
+      }
+    },
+    "sizes": [
+      "420 g",
+      "1.5 kg",
+      "4 kg",
+      "7 kg",
+      "14 kg"
+    ],
+    "analysis": {
+      "protein": {
+        "value": 32,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=4",
+        "note": null
+      },
+      "fat": {
+        "value": 17,
+        "unit": "%",
+        "status": "unconfirmed",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=4",
+        "note": {
+          "ar": "واجهة كيس 4 كجم تذكر دهون 12%، بينما يذكر الكتالوج 17%.",
+          "en": "The 4 kg bag front says 12% fat; the catalogue says 17%."
+        }
+      },
+      "fiber": {
+        "value": 4,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=4",
+        "note": null
+      },
+      "ash": {
+        "value": 6,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=4",
+        "note": null
+      }
+    },
+    "energy": {
+      "value": 3985,
+      "unit": "kcal/kg",
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-kitten-4kg-back.webp",
+      "note": {
+        "ar": "صورة ظهر كيس القطط الصغيرة هي نفسها صورة كيس القطط البالغة، لذا تحتاج القيمة إلى تأكيد من هريرة.",
+        "en": "The Kitten bag-back image is the same artwork as the Adult bag, so Horayra should confirm this value."
+      }
+    },
+    "eligibility": {
+      "life_stages": [
+        "kitten"
+      ],
+      "neutered_only": false,
+      "nursing_only": false
+    },
+    "needs": [
+      "growth",
+      "digestion"
+    ],
+    "color": "#E5BA76",
+    "image": "/brand/products/kitten.webp",
+    "source_url": {
+      "ar": "https://horayra.life/منتجات-هريرة/",
+      "en": "https://horayra.life/en/products/"
+    },
+    "data_notes": [
+      {
+        "ar": "واجهة كيس 4 كجم تذكر عمر \"+1 سنة\"، بينما يذكر الكتالوج والموقع من شهرين إلى 12 شهرًا.",
+        "en": "The 4 kg bag front says \"+1 years\"; the catalogue and the website say 2 to 12 months."
+      }
+    ]
+  },
+  {
+    "id": "hair-skin",
+    "line": "main",
+    "name": {
+      "ar": "هريرة للعناية بالشعر والجلد",
+      "en": "Horayra Hair & Skin"
+    },
+    "flavor": {
+      "ar": "دجاج وخضار",
+      "en": "Chicken & Vegetables"
+    },
+    "tagline": {
+      "ar": "عناية تبدأ من التغذية",
+      "en": "Beauty that starts from within"
+    },
+    "description": {
+      "ar": "غذاء جاف متكامل للقطط البالغة يدعم صحة الجلد والشعر، ويحتوي على أوميغا 3 والزنك.",
+      "en": "Complete dry food for adult cats that supports healthy skin and coat, with omega-3 and zinc."
+    },
+    "benefits": {
+      "ar": [
+        "أوميغا 3 لتغذية الشعر ولمعانه",
+        "الزنك لدعم صحة الجلد",
+        "بروتين لدعم العضلات",
+        "خضروات غنية بمضادات الأكسدة"
+      ],
+      "en": [
+        "Omega-3 to support a glossy coat",
+        "Zinc to support healthy skin",
+        "Protein to support muscles",
+        "Antioxidant-rich vegetables"
+      ]
+    },
+    "key_ingredients": [
+      {
+        "ar": "زنك",
+        "en": "Zinc"
+      },
+      {
+        "ar": "أوميغا 3",
+        "en": "Omega-3"
+      },
+      {
+        "ar": "إم أو إس وإف أو إس",
+        "en": "MOS & FOS"
+      }
+    ],
+    "ingredients": {
+      "text": {
+        "ar": "دجاج، ذرة، نخالة قمح، دهن الدجاج، زيت السمك، أحشاء دجاج، بطاطس، قرع، كوسة، جزر، قشر بذور السيليوم، خل (مواد حافظة طبيعية)، ريحان",
+        "en": "Chicken, corn, wheat bran, chicken digest, fish oil, chicken guts, potatoes, pumpkin, zucchini, carrots, psyllium seed husk, vinegar (natural preservatives), basil"
+      },
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-hair-skin-all-ingredients.webp",
+      "note": {
+        "ar": "قائمة لوحة المكونات في الموقع تختلف عن القائمة المطبوعة على ظهر الكيس.",
+        "en": "The website ingredient panel differs from the list printed on the bag back."
+      }
+    },
+    "sizes": [
+      "1.5 kg",
+      "4 kg"
+    ],
+    "analysis": {
+      "protein": {
+        "value": 28.5,
+        "unit": "%",
+        "status": "unconfirmed",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=5",
+        "note": {
+          "ar": "واجهة كيس 4 كجم تذكر بروتين 33%، بينما يذكر الكتالوج 28.5%.",
+          "en": "The 4 kg bag front says 33% protein; the catalogue says 28.5%."
+        }
+      },
+      "fat": {
+        "value": 16,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=5",
+        "note": null
+      },
+      "fiber": {
+        "value": 4,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=5",
+        "note": null
+      },
+      "ash": {
+        "value": 6,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=5",
+        "note": null
+      }
+    },
+    "energy": {
+      "value": 3985,
+      "unit": "kcal/kg",
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-hair-skin-4kg-back.webp",
+      "note": {
+        "ar": "القيمة مطبوعة على صورة ظهر الكيس، لكنها متطابقة على جميع منتجات الخط الرئيسي وتحتاج إلى تأكيد من هريرة.",
+        "en": "Printed on the bag-back image, but identical across the whole main line, so Horayra should confirm it."
+      }
+    },
+    "eligibility": {
+      "life_stages": [
+        "adult"
+      ],
+      "neutered_only": false,
+      "nursing_only": false
+    },
+    "needs": [
+      "coat",
+      "skin",
+      "shedding"
+    ],
+    "color": "#52C3D2",
+    "image": "/brand/products/hair-skin.webp",
+    "source_url": {
+      "ar": "https://horayra.life/منتجات-هريرة/",
+      "en": "https://horayra.life/en/products/"
+    },
+    "data_notes": []
+  },
+  {
+    "id": "sterilized",
+    "line": "main",
+    "name": {
+      "ar": "هريرة للقطط المعقمة",
+      "en": "Horayra Sterilized"
+    },
+    "flavor": {
+      "ar": "دجاج وخضار",
+      "en": "Chicken & Vegetables"
+    },
+    "tagline": {
+      "ar": "توازن يناسب احتياجات قطتك المعقمة",
+      "en": "The right balance for sterilized cats"
+    },
+    "description": {
+      "ar": "غذاء جاف متكامل للقطط البالغة المعقمة، ببروتين وألياف للمساعدة في الحفاظ على الوزن المثالي والنشاط.",
+      "en": "Complete dry food for sterilized adult cats, with protein and fiber to help maintain an ideal weight and activity."
+    },
+    "benefits": {
+      "ar": [
+        "بروتين يدعم الكتلة العضلية",
+        "ألياف طبيعية للشعور بالشبع",
+        "مكونات داعمة لصحة الجهاز البولي",
+        "مزيج من مضادات الأكسدة"
+      ],
+      "en": [
+        "Protein to support lean muscle",
+        "Natural fiber to help cats feel full",
+        "Ingredients that support urinary health",
+        "An antioxidant blend"
+      ]
+    },
+    "key_ingredients": [
+      {
+        "ar": "شمندر",
+        "en": "Beetroot"
+      },
+      {
+        "ar": "كركم",
+        "en": "Turmeric"
+      },
+      {
+        "ar": "إم أو إس وإف أو إس",
+        "en": "MOS & FOS"
+      }
+    ],
+    "ingredients": {
+      "text": {
+        "ar": "دجاج مجفف، ذرة، قمح أسمر، دهن دجاج، زيت سمك، كبد دجاج، قلوب دجاج، بطاطس، قرع، كوسة، جزر، ملح بحري، صمغ عربي، ريحان",
+        "en": "Dried chicken, corn, brown wheat, chicken fat, fish oil, chicken liver, chicken heart, potatoes, pumpkin, zucchini, carrots, sea salt, Arabic gum, basil"
+      },
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-sterilized-all-ingredients.webp",
+      "note": {
+        "ar": "قائمة لوحة المكونات في الموقع تختلف عن القائمة المطبوعة على ظهر الكيس.",
+        "en": "The website ingredient panel differs from the list printed on the bag back."
+      }
+    },
+    "sizes": [
+      "420 g",
+      "1.5 kg",
+      "4 kg",
+      "7 kg"
+    ],
+    "analysis": {
+      "protein": {
+        "value": 28,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=6",
+        "note": null
+      },
+      "fat": {
+        "value": 11,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=6",
+        "note": null
+      },
+      "fiber": {
+        "value": 4,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=6",
+        "note": null
+      },
+      "ash": {
+        "value": 6,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=6",
+        "note": null
+      }
+    },
+    "energy": {
+      "value": 3985,
+      "unit": "kcal/kg",
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-sterilized-4kg-back.webp",
+      "note": {
+        "ar": "القيمة مطبوعة على صورة ظهر الكيس، لكنها متطابقة على جميع منتجات الخط الرئيسي وتحتاج إلى تأكيد من هريرة.",
+        "en": "Printed on the bag-back image, but identical across the whole main line, so Horayra should confirm it."
+      }
+    },
+    "eligibility": {
+      "life_stages": [
+        "adult"
+      ],
+      "neutered_only": true,
+      "nursing_only": false
+    },
+    "needs": [
+      "weight",
+      "sterilized"
+    ],
+    "color": "#68A491",
+    "image": "/brand/products/sterilized.webp",
+    "source_url": {
+      "ar": "https://horayra.life/منتجات-هريرة/",
+      "en": "https://horayra.life/en/products/"
+    },
+    "data_notes": []
+  },
+  {
+    "id": "mother-kitten",
+    "line": "main",
+    "name": {
+      "ar": "هريرة للأم المرضعة",
+      "en": "Horayra Mother & Kitten"
+    },
+    "flavor": {
+      "ar": "دجاج وخضار",
+      "en": "Chicken & Vegetables"
+    },
+    "tagline": {
+      "ar": "تغذية تدعم الأم وصغارها",
+      "en": "Nutrition for mom and her kittens"
+    },
+    "description": {
+      "ar": "غذاء جاف متكامل غني بالعناصر الغذائية للأم المرضعة وصغارها.",
+      "en": "Complete, nutrient-rich dry food for nursing mothers and their kittens."
+    },
+    "benefits": {
+      "ar": [
+        "بروتين لاحتياجات الأم",
+        "غني بالعناصر الغذائية والطاقة",
+        "مكونات تدعم الهضم",
+        "مضادات أكسدة لدعم المناعة"
+      ],
+      "en": [
+        "Protein for a nursing mother's needs",
+        "Rich in nutrients and energy",
+        "Ingredients that support digestion",
+        "Antioxidants to help support immunity"
+      ]
+    },
+    "key_ingredients": [
+      {
+        "ar": "شمندر",
+        "en": "Beetroot"
+      },
+      {
+        "ar": "رمان",
+        "en": "Pomegranate"
+      },
+      {
+        "ar": "إم أو إس وإف أو إس",
+        "en": "MOS & FOS"
+      }
+    ],
+    "ingredients": {
+      "text": {
+        "ar": "دجاج، ذرة، نخالة قمح، دهن الدجاج، زيت السمك، أحشاء دجاج، بطاطس، قرع، كوسة، جزر، قشر بذور السيليوم، خل (مواد حافظة طبيعية)، ريحان",
+        "en": "Chicken, corn, wheat bran, chicken digest, fish oil, chicken guts, potatoes, pumpkin, zucchini, carrots, psyllium seed husk, vinegar (natural preservatives), basil"
+      },
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-mother-all-ingredients.webp",
+      "note": {
+        "ar": "قائمة لوحة المكونات في الموقع تختلف عن القائمة المطبوعة على ظهر الكيس.",
+        "en": "The website ingredient panel differs from the list printed on the bag back."
+      }
+    },
+    "sizes": [
+      "420 g",
+      "1.5 kg",
+      "4 kg"
+    ],
+    "analysis": {
+      "protein": {
+        "value": 32,
+        "unit": "%",
+        "status": "unconfirmed",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=7",
+        "note": {
+          "ar": "واجهة كيس 4 كجم تذكر بروتين 34%، بينما يذكر الكتالوج 32%.",
+          "en": "The 4 kg bag front says 34% protein; the catalogue says 32%."
+        }
+      },
+      "fat": {
+        "value": 12,
+        "unit": "%",
+        "status": "unconfirmed",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=7",
+        "note": {
+          "ar": "واجهة كيس 4 كجم تذكر دهون 22%، بينما يذكر الكتالوج 12%.",
+          "en": "The 4 kg bag front says 22% fat; the catalogue says 12%."
+        }
+      },
+      "fiber": {
+        "value": 4,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=7",
+        "note": null
+      },
+      "ash": {
+        "value": 6,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=7",
+        "note": null
+      }
+    },
+    "energy": {
+      "value": 3985,
+      "unit": "kcal/kg",
+      "status": "unconfirmed",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-mother-4kg-back.webp",
+      "note": {
+        "ar": "القيمة مطبوعة على صورة ظهر الكيس، لكنها متطابقة على جميع منتجات الخط الرئيسي وتحتاج إلى تأكيد من هريرة.",
+        "en": "Printed on the bag-back image, but identical across the whole main line, so Horayra should confirm it."
+      }
+    },
+    "eligibility": {
+      "life_stages": [
+        "adult",
+        "kitten"
+      ],
+      "neutered_only": false,
+      "nursing_only": true
+    },
+    "needs": [
+      "nursing"
+    ],
+    "color": "#D966A4",
+    "image": "/brand/products/mother-kitten.webp",
+    "source_url": {
+      "ar": "https://horayra.life/منتجات-هريرة/",
+      "en": "https://horayra.life/en/products/"
+    },
+    "data_notes": []
+  },
+  {
+    "id": "care-digestive",
+    "line": "care",
+    "name": {
+      "ar": "هريرة للجهاز الهضمي",
+      "en": "Horayra Digestive Care"
+    },
+    "flavor": null,
+    "tagline": {
+      "ar": "تغذية تدعم هضمًا متوازنًا",
+      "en": "Nutrition for balanced digestion"
+    },
+    "description": {
+      "ar": "غذاء جاف متكامل لدعم كفاءة الهضم وصحة الجهاز الهضمي، بدقيق الخروب وزيت جوز الهند.",
+      "en": "Complete dry food designed to support efficient digestion, with carob flour and coconut oil."
+    },
+    "benefits": {
+      "ar": [
+        "أحماض دهنية متوسطة السلسلة (MCTs)",
+        "ألياف طبيعية لانتظام الهضم",
+        "مكونات تدعم توازن البيئة المعوية",
+        "بروتين للتغذية اليومية"
+      ],
+      "en": [
+        "Medium-chain fatty acids (MCTs)",
+        "Natural fiber to help keep digestion regular",
+        "Ingredients that support a balanced gut environment",
+        "Protein for daily nutrition"
+      ]
+    },
+    "key_ingredients": [
+      {
+        "ar": "زيت جوز الهند",
+        "en": "Coconut oil"
+      },
+      {
+        "ar": "دقيق الخروب",
+        "en": "Carob flour"
+      },
+      {
+        "ar": "إم أو إس وإف أو إس",
+        "en": "MOS & FOS"
+      }
+    ],
+    "ingredients": {
+      "text": null,
+      "status": "unavailable",
+      "source_url": null,
+      "note": {
+        "ar": "لم نجد قائمة مكونات كاملة منشورة.",
+        "en": "No full ingredient list was found published."
+      }
+    },
+    "sizes": [
+      "400 g",
+      "1.5 kg",
+      "4 kg",
+      "7 kg",
+      "14 kg"
+    ],
+    "analysis": {
+      "protein": {
+        "value": 29,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=10",
+        "note": null
+      },
+      "fat": {
+        "value": 16,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=10",
+        "note": null
+      },
+      "fiber": {
+        "value": 6,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=10",
+        "note": null
+      },
+      "ash": {
+        "value": 8,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=10",
+        "note": null
+      }
+    },
+    "energy": {
+      "value": 3985,
+      "unit": "kcal/kg",
+      "status": "demo",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-adult-4kg-back.webp",
+      "note": {
+        "ar": "قيمة تجريبية: لم تُنشر طاقة هذا المنتج، واستُخدمت قيمة منتج القطط البالغة مؤقتًا.",
+        "en": "Demo value: no calorie figure is published for this product, so the Adult figure stands in."
+      }
+    },
+    "eligibility": {
+      "life_stages": [
+        "adult"
+      ],
+      "neutered_only": false,
+      "nursing_only": false
+    },
+    "needs": [
+      "digestive care"
+    ],
+    "color": "#4B8F66",
+    "image": "/brand/products/care-digestive.webp",
+    "source_url": {
+      "ar": "https://horayra.life/منتجات-هريرة/",
+      "en": "https://horayra.life/en/products/"
+    },
+    "data_notes": [
+      {
+        "ar": "الكتالوج يذكر حجم 1.5 كجم فقط، بينما يذكر الموقع خمسة أحجام.",
+        "en": "The catalogue lists only the 1.5 kg size; the website lists five sizes."
+      }
+    ]
+  },
+  {
+    "id": "care-sensitive",
+    "line": "care",
+    "name": {
+      "ar": "هريرة للمعدة الحساسة",
+      "en": "Horayra Sensitive Stomach"
+    },
+    "flavor": null,
+    "tagline": {
+      "ar": "تغذية لطيفة على المعدة",
+      "en": "Gentle on the stomach"
+    },
+    "description": {
+      "ar": "غذاء جاف متكامل للقطط ذات المعدة الحساسة بمكونات سهلة الهضم، منها دقيق الشوفان ومستخلص اليوكا.",
+      "en": "Complete dry food for cats with sensitive stomachs, with easy-to-digest ingredients including oat flour and yucca extract."
+    },
+    "benefits": {
+      "ar": [
+        "بروتين سهل الامتصاص",
+        "ألياف طبيعية لتحسين الهضم",
+        "مكونات تدعم الراحة الهضمية"
+      ],
+      "en": [
+        "Easily absorbed protein",
+        "Natural fiber to help digestion",
+        "Ingredients that help support digestive comfort"
+      ]
+    },
+    "key_ingredients": [
+      {
+        "ar": "دقيق الشوفان",
+        "en": "Oat flour"
+      },
+      {
+        "ar": "مستخلص اليوكا شيديغيرا",
+        "en": "Yucca schidigera extract"
+      },
+      {
+        "ar": "إم أو إس وإف أو إس",
+        "en": "MOS & FOS"
+      }
+    ],
+    "ingredients": {
+      "text": null,
+      "status": "unavailable",
+      "source_url": null,
+      "note": {
+        "ar": "لم نجد قائمة مكونات كاملة منشورة.",
+        "en": "No full ingredient list was found published."
+      }
+    },
+    "sizes": [
+      "400 g",
+      "1.5 kg",
+      "4 kg",
+      "7 kg",
+      "14 kg"
+    ],
+    "analysis": {
+      "protein": {
+        "value": 29,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=9",
+        "note": null
+      },
+      "fat": {
+        "value": 15,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=9",
+        "note": null
+      },
+      "fiber": {
+        "value": 4,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=9",
+        "note": null
+      },
+      "ash": {
+        "value": 8,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=9",
+        "note": null
+      }
+    },
+    "energy": {
+      "value": 3985,
+      "unit": "kcal/kg",
+      "status": "demo",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-adult-4kg-back.webp",
+      "note": {
+        "ar": "قيمة تجريبية: لم تُنشر طاقة هذا المنتج، واستُخدمت قيمة منتج القطط البالغة مؤقتًا.",
+        "en": "Demo value: no calorie figure is published for this product, so the Adult figure stands in."
+      }
+    },
+    "eligibility": {
+      "life_stages": [
+        "adult"
+      ],
+      "neutered_only": false,
+      "nursing_only": false
+    },
+    "needs": [
+      "sensitive stomach care"
+    ],
+    "color": "#2E7F9F",
+    "image": "/brand/products/care-sensitive.webp",
+    "source_url": {
+      "ar": "https://horayra.life/منتجات-هريرة/",
+      "en": "https://horayra.life/en/products/"
+    },
+    "data_notes": [
+      {
+        "ar": "الكتالوج يذكر حجم 1.5 كجم فقط، بينما يذكر الموقع خمسة أحجام.",
+        "en": "The catalogue lists only the 1.5 kg size; the website lists five sizes."
+      }
+    ]
+  },
+  {
+    "id": "care-urinary",
+    "line": "care",
+    "name": {
+      "ar": "هريرة للجهاز البولي",
+      "en": "Horayra Urinary Care"
+    },
+    "flavor": null,
+    "tagline": {
+      "ar": "تغذية تدعم صحة الجهاز البولي",
+      "en": "Nutrition for a healthy urinary tract"
+    },
+    "description": {
+      "ar": "غذاء جاف متكامل لدعم صحة الجهاز البولي وتوازن السوائل والمعادن، بمستخلص التوت البري وجذر الفاليريان.",
+      "en": "Complete dry food designed to support urinary health and fluid and mineral balance, with cranberry extract and valerian root."
+    },
+    "benefits": {
+      "ar": [
+        "مكونات لدعم صحة الجهاز البولي",
+        "يساعد على توازن السوائل والمعادن",
+        "بروتين لدعم العضلات"
+      ],
+      "en": [
+        "Ingredients to support urinary health",
+        "Helps maintain fluid and mineral balance",
+        "Protein for healthy muscles"
+      ]
+    },
+    "key_ingredients": [
+      {
+        "ar": "مستخلص التوت البري",
+        "en": "Cranberry extract"
+      },
+      {
+        "ar": "جذر الفاليريان",
+        "en": "Valerian root"
+      },
+      {
+        "ar": "إم أو إس وإف أو إس",
+        "en": "MOS & FOS"
+      }
+    ],
+    "ingredients": {
+      "text": null,
+      "status": "unavailable",
+      "source_url": null,
+      "note": {
+        "ar": "لم نجد قائمة مكونات كاملة منشورة.",
+        "en": "No full ingredient list was found published."
+      }
+    },
+    "sizes": [
+      "400 g",
+      "1.5 kg",
+      "4 kg",
+      "7 kg",
+      "14 kg"
+    ],
+    "analysis": {
+      "protein": {
+        "value": 28,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=8",
+        "note": null
+      },
+      "fat": {
+        "value": 14,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=8",
+        "note": null
+      },
+      "fiber": {
+        "value": 4,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=8",
+        "note": null
+      },
+      "ash": {
+        "value": 7,
+        "unit": "%",
+        "status": "official",
+        "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-product-catalogue.pdf#page=8",
+        "note": null
+      }
+    },
+    "energy": {
+      "value": 3985,
+      "unit": "kcal/kg",
+      "status": "demo",
+      "source_url": "https://horayra.life/wp-content/uploads/2026/10/horayra-hq-adult-4kg-back.webp",
+      "note": {
+        "ar": "قيمة تجريبية: لم تُنشر طاقة هذا المنتج، واستُخدمت قيمة منتج القطط البالغة مؤقتًا.",
+        "en": "Demo value: no calorie figure is published for this product, so the Adult figure stands in."
+      }
+    },
+    "eligibility": {
+      "life_stages": [
+        "adult"
+      ],
+      "neutered_only": false,
+      "nursing_only": false
+    },
+    "needs": [
+      "urinary care"
+    ],
+    "color": "#C39B3B",
+    "image": "/brand/products/care-urinary.webp",
+    "source_url": {
+      "ar": "https://horayra.life/منتجات-هريرة/",
+      "en": "https://horayra.life/en/products/"
+    },
+    "data_notes": [
+      {
+        "ar": "الكتالوج يذكر حجم 1.5 كجم فقط، بينما يذكر الموقع خمسة أحجام.",
+        "en": "The catalogue lists only the 1.5 kg size; the website lists five sizes."
+      }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@import "@fontsource-variable/alexandria";
+
+/* Colours sampled from horayra.life; Alexandria is the typeface used on dff.sa. */
+@theme {
+  --font-sans: "Alexandria Variable", Tahoma, Arial, sans-serif;
+  --color-brand: #4f4089;
+  --color-brand-dark: #3f326f;
+  --color-coral: #f49375;
+  --color-coral-dark: #e07c5c;
+  --color-plum: #974f80;
+  --color-sand: #e5ba76;
+  --color-aqua: #52c3d2;
+  --color-sage: #68a491;
+  --color-lilac: #f3f1fa;
+  --color-line: #e3e0ee;
+  --color-line-strong: #cfc9e6;
+  --color-ink: #4a4a4a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    line-height: 1.8;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-medium text-brand;
+    /* Arabic descenders need more room than Latin ones. */
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .btn-primary,
+  .btn-coral,
+  .btn-outline {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-6 py-2.5 text-center text-sm font-medium transition-colors disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply bg-brand text-white hover:bg-brand-dark;
+  }
+  .btn-coral {
+    @apply bg-coral text-white hover:bg-coral-dark;
+  }
+  .btn-outline {
+    @apply border-[1.5px] border-brand bg-white text-brand hover:bg-lilac;
+  }
+  .card {
+    @apply rounded-[18px] border border-line bg-white p-5 sm:p-7;
+  }
+  .field {
+    @apply min-h-12 w-full rounded-xl border border-line-strong bg-white px-4 py-2.5 text-sm placeholder:text-ink/60 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand;
+  }
+  .label {
+    @apply mb-2 block text-sm font-medium text-brand;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
